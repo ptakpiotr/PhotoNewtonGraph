@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhotoNewtonGraph.Api", "PhotoNewtonGraph.Api\PhotoNewtonGraph.Api.csproj", "{BD9EC11C-11AD-4AB5-B3BF-5277658B8195}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhotoNewtonGraph.AppHost", "PhotoNewtonGraph.AppHost\PhotoNewtonGraph.AppHost.csproj", "{F199288C-ED08-4916-991A-02DC897C6EAB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhotoNewtonGraph.Drawer", "PhotoNewtonGraph.Drawer\PhotoNewtonGraph.Drawer.csproj", "{EC0E0AD8-F57A-42D9-9704-638CC7A83D17}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhotoNewtonGraph.ServiceDefaults", "PhotoNewtonGraph.ServiceDefaults\PhotoNewtonGraph.ServiceDefaults.csproj", "{0894E313-6606-4267-B62E-2F17400AAFCE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhotoNewtonGraph.Resources", "PhotoNewtonGraph.Resources\PhotoNewtonGraph.Resources.csproj", "{DA453965-FD0E-4978-9FB8-CA5AEBB0F180}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BD9EC11C-11AD-4AB5-B3BF-5277658B8195}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD9EC11C-11AD-4AB5-B3BF-5277658B8195}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD9EC11C-11AD-4AB5-B3BF-5277658B8195}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD9EC11C-11AD-4AB5-B3BF-5277658B8195}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F199288C-ED08-4916-991A-02DC897C6EAB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F199288C-ED08-4916-991A-02DC897C6EAB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F199288C-ED08-4916-991A-02DC897C6EAB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F199288C-ED08-4916-991A-02DC897C6EAB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EC0E0AD8-F57A-42D9-9704-638CC7A83D17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC0E0AD8-F57A-42D9-9704-638CC7A83D17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC0E0AD8-F57A-42D9-9704-638CC7A83D17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC0E0AD8-F57A-42D9-9704-638CC7A83D17}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0894E313-6606-4267-B62E-2F17400AAFCE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0894E313-6606-4267-B62E-2F17400AAFCE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0894E313-6606-4267-B62E-2F17400AAFCE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0894E313-6606-4267-B62E-2F17400AAFCE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA453965-FD0E-4978-9FB8-CA5AEBB0F180}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA453965-FD0E-4978-9FB8-CA5AEBB0F180}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA453965-FD0E-4978-9FB8-CA5AEBB0F180}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA453965-FD0E-4978-9FB8-CA5AEBB0F180}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
